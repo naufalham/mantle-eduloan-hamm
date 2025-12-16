@@ -1,4 +1,4 @@
-export const eduLoanAddress = '0xaC6173752c2BDDde630091A3FEe9b60Aef0B4659' as const;
+export const eduLoanAddress = '0x5ddf905b7a36d1dbd6c09aac507fd47f87d23852' as const;
 
 export const eduLoanABI = [
   {
